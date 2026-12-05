@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku</title>
+</head>
+<body>
+    <header class="header">
+        <h1 class="header__logo">sudoku</h1>
+        <nav class="header__nav">
+            <ul class="header__menu">
+                <li class="header__option">
+                    <button class="header__button header__button--newgame" type="button">New Game</button>
+                </li>
+                <li class="header__option">
+                    <button class="header__button" type="button">Pause</button>
+                </li>
+                <li class="header__option">
+                    <button class="header__button" type="button">Restart</button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="info">
+            <div class="info__timer">
+                <img class="info__image" src="assets/hourglass.svg" alt="time" width="72" height="93">
+                <p class="info__time">00:00</p>
+            </div>
+
+            <div class="info__lives">
+            </div>
+        </section>
+
+        <section class="grid">
+        </section>
+        
+        <section class="options">
+            <button class="options__button" type="button">Undo</button>
+            <button class="options__button" type="button">Erase</button>
+            <button class="options__button" type="button">Notes</button>
+            <button class="options__button" type="button">Hint</button>
+        </section>
+
+        <section class="keypad">
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a class="footer__support" href="https://github.com/Cristian-Nastase" target="_blank" rel="noopener noreferrer">Support</a>
+    </footer>
+</body>
+</html>
