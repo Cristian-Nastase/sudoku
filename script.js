@@ -1,17 +1,17 @@
-const grid = document.querySelector(".grid");
-const gridSize = 81;
+const gridElement = document.querySelector(".grid");
+const gridElementSize = 81;
 
 const loadGrid = function() {
-    grid.replaceChildren();
+    gridElement.replaceChildren();
 
     let index;
 
-    for(index = 0; index < gridSize; index++) {
+    for(index = 0; index < gridElementSize; index++) {
         let cell = document.createElement("div");
         cell.classList.add("cell");
         cell.innerText = Math.ceil(Math.random() * 9);
 
-        grid.appendChild(cell);
+        gridElement.appendChild(cell);
     }
 }
 
@@ -32,3 +32,30 @@ const loadKeypad = function() {
 
 loadGrid();
 loadKeypad();
+
+const grid = Array.from({length:9}, () => Array(9).fill(0));
+
+const checkLine = function() {
+//merge efectiv pe linie si da return la true daca poate fi pus elementul pe
+//acea linie, fals in caz contrar
+}
+
+const checkColumn = function() {
+//merge efectiv pe coloana si da return la true daca poate fi pus elementul pe
+//coloana, fals contrar
+}
+
+const checkBox = function() {
+//merge in casuta si da return la true daca nu intra in conflict cu
+//orice alt element din casuta, fals contrar
+}
+
+const bkt = function() {
+//incepe sa puna pentru fiecare element dupa conditiile checkLine/col/box 
+}
+
+const createGrid = function() {
+    // apeleaza bkt si load grid
+}
+
+createGrid();
